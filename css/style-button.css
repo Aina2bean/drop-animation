@@ -1,0 +1,40 @@
+@charset "UTF-8";
+
+.animate-wrapper {
+	position: relative;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 200px;
+}
+
+.animate-button {
+	appearance: none;
+	padding: 20px;
+	border-radius: 6px;
+	background: coral;
+	border: none;
+	cursor: pointer;
+	position: relative;
+	z-index: 2;
+}
+.animate-button:focus-visible {
+	outline: 2px solid rgb(145, 43, 7);
+}
+
+.animate-button-text {
+	font-weight: bold;
+	color: #fff;
+}
+
+.water-drop {
+	position: absolute;
+	top: 0;
+	left: calc(50% - 10px);
+	width: 20px;
+	height: 20px;
+	border-radius: 50%;
+	background-color: coral;
+	opacity: 0;
+	z-index: -1;
+}
